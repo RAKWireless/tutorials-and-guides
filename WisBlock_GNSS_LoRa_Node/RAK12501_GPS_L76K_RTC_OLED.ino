@@ -8,7 +8,7 @@
 // ---------- Settings ----------
 #define LOCAL_UTC_OFFSET -5   // Colombia = UTC-5 (no daylight saving). Old code used +8 (HKT)
 #define LOCAL_TZ_LABEL   "COL"
-#define REPORT_INTERVAL  10000UL  // ms, same as old code
+#define REPORT_INTERVAL  10000UL  
 
 // ---------- OLED ----------
 #define I2C_ADDRESS 0x3C
